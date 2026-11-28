@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finalizar compra — Maison Élan | Pago seguro</title>
+  <meta
+    name="description"
+    content="Finaliza tu pedido en Maison Élan de forma segura. Introduce tus datos de contacto, dirección de envío y método de pago. Moda francesa minimalista."
+  />
+  <meta
+    name="keywords"
+    content="checkout, pago seguro, Maison Élan, finalizar compra, moda francesa, envío Francia, Apple Pay, PayPal"
+  />
+  <meta name="author" content="Maison Élan" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://maisonelan.com/checkout.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Finalizar compra — Maison Élan" />
+  <meta
+    property="og:description"
+    content="Pago seguro con cifrado SSL. Envío gratuito disponible."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maisonelan.com/checkout.html" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Maison Élan" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Finalizar compra — Maison Élan" />
+  <meta
+    name="twitter:description"
+    content="Pago seguro con cifrado SSL. Envío gratuito disponible."
+  />
+
+  <!-- JSON‑LD Schema.org — CheckoutPage -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CheckoutPage",
+      "name": "Finalizar compra Maison Élan",
+      "description": "Página de pago seguro para completar tu pedido.",
+      "url": "https://maisonelan.com/checkout.html",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Product",
+              "name": "Abrigo Estructurado",
+              "sku": "ME-ABR-001",
+              "offers": { "@type": "Offer", "price": "240.00", "priceCurrency": "EUR" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Product",
+              "name": "Camisa de Lino",
+              "sku": "ME-CAM-002",
+              "offers": { "@type": "Offer", "price": "95.00", "priceCurrency": "EUR" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Product",
+              "name": "Bolso Bandolera",
+              "sku": "ME-ACC-004",
+              "offers": { "@type": "Offer", "price": "180.00", "priceCurrency": "EUR" }
+            }
+          }
+        ]
+      }
+    }
+  </script>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter + Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* Tipografía base */
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    /* Transiciones suaves */
+    a, button {
+      transition: all 0.2s ease;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- ══════════════════════════════════════════════
+       HEADER / NAV (REUTILIZABLE — mismo bloque que
+       en index.html, catalogo.html, producto.html,
+       carrito.html)
+       ══════════════════════════════════════════════ -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4 gap-4">
+
+        <!-- Logo -->
+        <a
+          href="index.html"
+          class="text-2xl font-serif font-bold tracking-tight text-gray-900 hover:text-gray-600"
+        >
+          Maison&nbsp;Élan
+        </a>
+
+        <!-- Navegación principal (escritorio) -->
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium"
+          aria-label="Navegación principal"
+        >
+          <a
+            href="catalogo.html"
+            class="text-gray-700 hover:text-black border-b-2 border-transparent hover:border-black pb-0.5"
+          >
+            Catálogo
+          </a>
+          <a href="catalogo.html?categoria=calzado" class="text-gray-700 hover:text-black">
+            Calzado
+          </a>
+          <a href="catalogo.html?categoria=camisas" class="text-gray-700 hover:text-black">
+            Camisas
+          </a>
+          <a href="catalogo.html?categoria=pantalones" class="text-gray-700 hover:text-black">
+            Pantalones
+          </a>
+          <a href="catalogo.html?categoria=accesorios" class="text-gray-700 hover:text-black">
+            Accesorios
+          </a>
+        </nav>
+
+        <!-- Acciones: buscar, cuenta, carrito -->
+        <div class="flex items-center gap-3">
+
+          <!-- Buscador (escritorio) -->
+          <form
+            action="catalogo.html"
+            method="get"
+            role="search"
+            class="hidden md:flex relative items-center"
+          >
+            <label for="search-desktop" class="sr-only">Buscar productos</label>
+            <input
+              id="search-desktop"
+              type="search"
+              name="q"
+              placeholder="Buscar…"
+              class="w-40 lg:w-56 text-sm border border-gray-300 rounded-full py-1.5 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+            />
+          </form>
+
+          <!-- Icono cuenta de usuario -->
+          <a href="#" class="text-gray-600 hover:text-black" aria-label="Mi cuenta">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="7" r="4.5" />
+              <path d="M6,13 L18,13 L12,20 L6,13 L18,13" stroke-linejoin="round" />
+              <circle cx="12" cy="16" r="4" />
+            </svg>
+          </a>
+
+          <!-- Icono carrito con badge -->
+          <a
+            href="carrito.html"
+            class="relative text-gray-600 hover:text-black"
+            aria-label="Carrito de compras (3 artículos)"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="18" height="14" rx="2" />
+              <rect x="8" y="0" width="8" height="3" rx="1" />
+            </svg>
+            <span
+              class="absolute -top-1.5 -right-1.5 bg-gray-900 text-white text-[10px] font-bold leading-none w-4 h-4 rounded-full flex items-center justify-center"
+              aria-label="3 artículos"
+            >3</span>
+          </a>
+
+          <!-- Botón menú móvil (hamburguesa) -->
+          <button
+            id="menu-toggle"
+            class="md:hidden p-1 text-gray-700 hover:text-black"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú móvil (oculto por defecto) -->
+    <div
+      id="mobile-menu"
+      class="md:hidden hidden border-t border-gray-200 bg-white shadow-lg"
+      role="navigation"
+      aria-label="Navegación móvil"
+    >
+      <div class="max-w-7xl mx-auto px-4 py-4 space-y-3 text-sm">
+        <form action="catalogo.html" method="get" role="search" class="mb-3">
+          <label for="search-mobile" class="sr-only">Buscar productos</label>
+          <input
+            id="search-mobile"
+            type="search"
+            name="q"
+            placeholder="Buscar productos…"
+            class="w-full text-sm border border-gray-300 rounded-full py-2 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900"
+          />
+        </form>
+        <a
+          href="catalogo.html"
+          class="block py-2 px-3 font-medium text-gray-800 hover:bg-gray-100 rounded"
+        >Catálogo</a>
+        <a
+          href="catalogo.html?categoria=calzado"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Calzado</a>
+        <a
+          href="catalogo.html?categoria=camisas"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Camisas</a>
+        <a
+          href="catalogo.html?categoria=pantalones"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Pantalones</a>
+        <a
+          href="catalogo.html?categoria=accesorios"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Accesorios</a>
+        <hr class="my-2 border-gray-200" />
+        <a
+          href="#"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Mi cuenta</a>
+        <a
+          href="carrito.html"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Carrito (3)</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+    <!-- ══════════════════════════════════════════════
+         CHECKOUT — FINALIZAR COMPRA
+         ══════════════════════════════════════════════ -->
+
+    <!-- Hero interno -->
+    <section class="bg-gray-50 border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+        <span class="text-xs uppercase tracking-[0.15em] text-gray-500">Casi listo</span>
+        <h1 class="text-3xl lg:text-5xl font-serif font-bold mt-2">
+          Finalizar compra
+        </h1>
+        <p class="text-sm lg:text-base text-gray-600 max-w-2xl mt-3">
+          Completa tus datos y elige tu método de pago. Todos los datos se transmiten
+          de forma segura con cifrado SSL.
+        </p>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+      <div class="lg:grid lg:grid-cols-3 lg:gap-10">
+
+        <!-- ─── FORMULARIO (2/3 ancho en escritorio) ─── -->
+        <div class="lg:col-span-2">
+
+          <form action="index.html" method="get" novalidate>
+
+            <!-- ═══ 1. INFORMACIÓN DE CONTACTO ═══ -->
+            <fieldset class="mb-8">
+              <legend class="text-sm font-semibold text-gray-700 uppercase tracking-wider mb-4 pb-1 border-b border-gray-200 w-full">
+                Información de contacto
+              </legend>
+
+              <div class="mb-4">
+                <label for="nombre-completo" class="block text-sm text-gray-600 mb-1">Nombre completo</label>
+                <input
+                  id="nombre-completo"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Marie Dubois"
+                  class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                  required
+                />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="email" class="block text-sm text-gray-600 mb-1">Correo electrónico</label>
+                  <input
+                    id="email"
+                    type="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    placeholder="marie@ejemplo.com"
+                    class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                    required
+                  />
+                </div>
+                <div>
+                  <label for="telefono" class="block text-sm text-gray-600 mb-1">Teléfono</label>
+                  <input
+                    id="telefono"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    placeholder="+33 6 12 34 56 78"
+                    class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                  />
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- ═══ 2. DIRECCIÓN DE ENVÍO ═══ -->
+            <fieldset class="mb-8">
+              <legend class="text-sm font-semibold text-gray-700 uppercase tracking-wider mb-4 pb-1 border-b border-gray-200 w-full">
+                Dirección de envío
+              </legend>
+
+              <div class="mb-4">
+                <label for="direccion" class="block text-sm text-gray-600 mb-1">Dirección</label>
+                <input
+                  id="direccion"
+                  type="text"
+                  autocomplete="street-address"
+                  placeholder="12 Rue de la Paix"
+                  class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                  required
+                />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label for="codigo-postal" class="block text-sm text-gray-600 mb-1">Código postal</label>
+                  <input
+                    id="codigo-postal"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                    placeholder="75001"
+                    class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900"
+                    required
+                  />
+                </div>
+                <div>
+                  <label for="ciudad" class="block text-sm text-gray-600 mb-1">Ciudad</label>
+                  <input
+                    id="ciudad"
+                    type="text"
+                    autocomplete="address-level2"
+                    placeholder="París"
+                    class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900"
+                    required
+                  />
+                </div>
+                <div>
+                  <label for="pais" class="block text-sm text-gray-600 mb-1">País</label>
+                  <select
+                    id="pais"
+                    class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-gray-900"
+                  >
+                    <option value="FR" selected>Francia</option>
+                    <option value="ES">España</option>
+                    <option value="PT">Portugal</option>
+                    <option value="IT">Italia</option>
+                    <option value="DE">Alemania</option>
+                    <option value="BE">Bélgica</option>
+                    <option value="LU">Luxemburgo</option>
+                    <option value="CH">Suiza</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- ═══ 3. MÉTODO DE ENVÍO ═══ -->
+            <fieldset class="mb-8">
+              <legend class="text-sm font-semibold text-gray-700 uppercase tracking-wider mb-4 pb-1 border-b border-gray-200 w-full">
+                Método de envío
+              </legend>
+
+              <div class="space-y-3" role="radiogroup" aria-label="Seleccionar método de envío">
+                <label
+                  for="envio-estandar"
+                  class="flex items-center gap-3 border border-gray-200 rounded-xl p-3.5 cursor-pointer hover:bg-gray-50 transition-colors has-[:checked]:bg-gray-100 has-[:checked]:border-gray-900"
+                >
+                  <input
+                    id="envio-estandar"
+                    type="radio"
+                    name="envio"
+                    value="estandar"
+                    checked
+                    class="accent-gray-900"
+                  />
+                  <span class="text-sm font-medium text-gray-800">Estándar</span>
+                  <span class="text-xs text-gray-400">5–7 días hábiles</span>
+                  <span class="text-sm font-medium text-green-600 ml-auto">Gratis</span>
+                </label>
+
+                <label
+                  for="envio-expres"
+                  class="flex items-center gap-3 border border-gray-200 rounded-xl p-3.5 cursor-pointer hover:bg-gray-50 transition-colors"
+                >
+                  <input
+                    id="envio-expres"
+                    type="radio"
+                    name="envio"
+                    value="expres"
+                    class="accent-gray-900"
+                  />
+                  <span class="text-sm font-medium text-gray-800">Exprés</span>
+                  <span class="text-xs text-gray-400">1–2 días hábiles</span>
+                  <span class="text-sm font-medium text-gray-900 ml-auto">+12,50&nbsp;€</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- ═══ 4. MÉTODO DE PAGO ═══ -->
+            <fieldset class="mb-8">
+              <legend class="text-sm font-semibold text-gray-700 uppercase tracking-wider mb-4 pb-1 border-b border-gray-200 w-full">
+                Método de pago
+              </legend>
+
+              <div class="space-y-3" role="radiogroup" aria-label="Seleccionar método de pago">
+
+                <!-- Tarjeta -->
+                <label
+                  for="pago-tarjeta"
+                  class="flex items-center gap-3 border border-gray-200 rounded-xl p-3.5 cursor-pointer hover:bg-gray-50 transition-colors"
+                >
+                  <input
+                    id="pago-tarjeta"
+                    type="radio"
+                    name="pago"
+                    value="tarjeta"
+                    checked
+                    class="accent-gray-900"
+                  />
+                  <span class="text-sm font-medium text-gray-800">Tarjeta de crédito / débito</span>
+                  <span class="flex items-center gap-1.5 ml-auto text-xs" aria-label="Visa, Mastercard, Amex">
+                    <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Visa"></span>
+                    <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Mastercard"></span>
+                    <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Amex"></span>
+                  </span>
+                </label>
+
+                <!-- Apple Pay -->
+                <label
+                  for="pago-applepay"
+                  class="flex items-center gap-3 border border-gray-200 rounded-xl p-3.5 cursor-pointer hover:bg-gray-50 transition-colors"
+                >
+                  <input
+                    id="pago-applepay"
+                    type="radio"
+                    name="pago"
+                    value="applepay"
+                    class="accent-gray-900"
+                  />
+                  <span class="text-sm font-medium text-gray-800">Apple Pay</span>
+                  <span class="text-xs text-gray-400 ml-auto">Pago rápido con tu dispositivo</span>
+                </label>
+
+                <!-- PayPal -->
+                <label
+                  for="pago-paypal"
+                  class="flex items-center gap-3 border border-gray-200 rounded-xl p-3.5 cursor-pointer hover:bg-gray-50 transition-colors"
+                >
+                  <input
+                    id="pago-paypal"
+                    type="radio"
+                    name="pago"
+                    value="paypal"
+                    class="accent-gray-900"
+                  />
+                  <span class="text-sm font-medium text-gray-800">PayPal</span>
+                  <span class="text-xs text-gray-400 ml-auto">Inicia sesión en tu cuenta</span>
+                </label>
+              </div>
+
+              <!-- Campos de tarjeta (asociados al método tarjeta) -->
+              <div class="mt-5 border border-gray-200 rounded-xl p-4 bg-gray-50">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="card-number" class="block text-sm text-gray-600 mb-1">Número de tarjeta</label>
+                    <input
+                      id="card-number"
+                      type="text"
+                      inputmode="numeric"
+                      autocomplete="cc-number"
+                      placeholder="0000 0000 0000 0000"
+                      class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                    />
+                  </div>
+                  <div class="grid grid-cols-2 gap-3">
+                    <div>
+                      <label for="card-expiry" class="block text-sm text-gray-600 mb-1">Caducidad</label>
+                      <input
+                        id="card-expiry"
+                        type="text"
+                        autocomplete="cc-exp"
+                        placeholder="MM/AA"
+                        class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                      />
+                    </div>
+                    <div>
+                      <label for="card-cvc" class="block text-sm text-gray-600 mb-1">CVC</label>
+                      <input
+                        id="card-cvc"
+                        type="text"
+                        inputmode="numeric"
+                        autocomplete="cc-csc"
+                        placeholder="123"
+                        class="w-full border border-gray-300 rounded-xl py-2.5 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <p class="text-xs text-gray-400 mt-3 flex items-center gap-1.5">
+                  <span aria-hidden="true">🔒</span>
+                  Tus datos de pago están cifrados con SSL. No almacenamos información sensible.
+                </p>
+              </div>
+            </fieldset>
+
+            <!-- ═══ 5. BOTÓN DE CONFIRMACIÓN ═══ -->
+            <div class="flex flex-col sm:flex-row items-center gap-4 mt-2 mb-4">
+              <a
+                href="carrito.html"
+                class="text-sm font-medium text-gray-600 hover:text-black transition-colors"
+              >
+                <span aria-hidden="true" class="text-base">&larr;</span>
+                Volver al carrito
+              </a>
+              <button
+                type="submit"
+                class="w-full sm:flex-1 bg-gray-900 text-white text-center font-medium text-base px-8 py-3.5 rounded-full hover:bg-gray-700 transition-colors cursor-pointer"
+              >
+                Confirmar y pagar 755&nbsp;€
+              </button>
+            </div>
+
+            <p class="text-xs text-gray-400 text-center mt-1">
+              Al confirmar el pedido aceptas nuestros
+              <a href="#" class="underline text-gray-500 hover:text-gray-700">términos y condiciones</a>.
+            </p>
+
+          </form>
+        </div>
+
+        <!-- ─── RESUMEN DEL PEDIDO (1/3 ancho en escritorio) ─── -->
+        <aside class="bg-gray-50 rounded-2xl p-6 lg:p-8 mt-8 lg:mt-0 lg:col-span-1" aria-label="Resumen del pedido">
+          <h2 class="text-lg lg:text-xl font-serif font-bold mb-5">Tu pedido</h2>
+
+          <!-- Productos -->
+          <div class="space-y-2.5 text-sm">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-12 bg-gray-200 rounded-lg overflow-hidden flex-shrink-0">
+                <img
+                  src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='80'%3E%3Crect width='60' height='80' fill='%23e5e7eb'/%3E%3Crect x='10' y='10' width='40' height='60' rx='5' fill='%232a2a2a'/%3E%3C/svg%3E"
+                  alt="Abrigo Estructurado"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="flex-1 min-w-0">
+                <span class="block text-sm font-medium text-gray-800">Abrigo Estructurado</span>
+                <span class="text-xs text-gray-400">Cant: 2 · Talla S · Negro</span>
+                <span class="block text-sm font-medium text-gray-900 mt-0.5">480&nbsp;€</span>
+              </div>
+            </div>
+
+            <hr class="border-gray-200 my-1.5" />
+
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-12 bg-gray-200 rounded-lg overflow-hidden flex-shrink-0">
+                <img
+                  src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='80'%3E%3Crect width='60' height='80' fill='%23e5e7eb'/%3E%3Crect x='15' y='20' width='30' height='50' rx='5' fill='%23f0f0f0'/%3E%3C/svg%3E"
+                  alt="Camisa de Lino"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="flex-1 min-w-0">
+                <span class="block text-sm font-medium text-gray-800">Camisa de Lino</span>
+                <span class="text-xs text-gray-400">Cant: 1 · Talla M · Blanco</span>
+                <span class="block text-sm font-medium text-gray-900 mt-0.5">95&nbsp;€</span>
+              </div>
+            </div>
+
+            <hr class="border-gray-200 my-1.5" />
+
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-12 bg-gray-200 rounded-lg overflow-hidden flex-shrink-0">
+                <img
+                  src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='80'%3E%3Crect width='60' height='80' fill='%23e5e7eb'/%3E%3Crect x='15' y='15' width='30' height='40' rx='8' fill='%23d4c9b8'/%3E%3C/svg%3E"
+                  alt="Bolso Bandolera"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="flex-1 min-w-0">
+                <span class="block text-sm font-medium text-gray-800">Bolso Bandolera</span>
+                <span class="text-xs text-gray-400">Cant: 1 · Marfil</span>
+                <span class="block text-sm font-medium text-gray-900 mt-0.5">180&nbsp;€</span>
+              </div>
+            </div>
+          </div>
+
+          <hr class="my-5 border-gray-300" />
+
+          <!-- Totales -->
+          <div class="flex justify-between text-sm">
+            <span class="text-gray-600">Subtotal</span>
+            <span class="text-gray-900 font-medium">755&nbsp;€</span>
+          </div>
+          <div class="flex justify-between text-sm mt-2">
+            <span class="text-gray-600">Envío</span>
+            <span class="text-green-600 font-medium">Gratis</span>
+          </div>
+          <div class="flex justify-between text-sm mt-2">
+            <span class="text-gray-600">IVA incluido</span>
+            <span class="text-gray-500 font-medium">—</span>
+          </div>
+
+          <hr class="my-5 border-gray-300" />
+
+          <div class="flex justify-between text-base lg:text-lg font-semibold">
+            <span class="text-gray-800">Total</span>
+            <span class="text-gray-900">755&nbsp;€</span>
+          </div>
+
+          <!-- Badges de seguridad -->
+          <div class="mt-6 space-y-2 text-xs text-gray-400">
+            <p class="flex items-center gap-1.5">
+              <span class="w-3 h-3 bg-green-500 rounded-full" aria-hidden="true"></span>
+              Pago seguro con cifrado SSL
+            </p>
+            <p class="flex items-center gap-1.5">
+              <span class="w-3 h-3 bg-green-500 rounded-full" aria-hidden="true"></span>
+              Devolución gratuita en 30&nbsp;días
+            </p>
+            <p class="flex items-center gap-1.5">
+              <span class="w-3 h-3 bg-green-500 rounded-full" aria-hidden="true"></span>
+              Envío gratuito a partir de 150&nbsp;€
+            </p>
+          </div>
+
+          <!-- Métodos de pago aceptados -->
+          <div class="flex items-center justify-center gap-2 mt-5 text-xs text-gray-400">
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Visa"></span>
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Mastercard"></span>
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Amex"></span>
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Apple Pay"></span>
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="PayPal"></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER (REUTILIZABLE — mismo bloque que en
+       index.html, catalogo.html, producto.html,
+       carrito.html)
+       ══════════════════════════════════════════════ -->
+  <footer class="bg-gray-900 text-gray-300 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+
+        <!-- Marca -->
+        <div>
+          <a
+            href="index.html"
+            class="text-xl font-serif font-bold text-white tracking-tight block mb-3"
+          >
+            Maison&nbsp;Élan
+          </a>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Moda francesa con alma minimalista.<br />
+            Confeccionado con atención al detalle<br />
+            y compromiso con la calidad.
+          </p>
+        </div>
+
+        <!-- Categorías -->
+        <div>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Categorías
+          </h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="catalogo.html?categoria=calzado" class="text-gray-400 hover:text-white transition-colors">
+                Calzado
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=camisas" class="text-gray-400 hover:text-white transition-colors">
+                Camisas
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=pantalones" class="text-gray-400 hover:text-white transition-colors">
+                Pantalones
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=accesorios" class="text-gray-400 hover:text-white transition-colors">
+                Accesorios
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Legal
+          </h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Términos y condiciones
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Política de privacidad
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Sobre la marca
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Contacto
+          </h4>
+          <ul class="space-y-2 text-sm">
+            <li class="flex items-start gap-2">
+              <span class="text-gray-500" aria-hidden="true">✉</span>
+              <a href="mailto:bonjour@maisonelan.com" class="text-gray-400 hover:text-white transition-colors">
+                bonjour@maisonelan.com
+              </a>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-gray-500" aria-hidden="true">📞</span>
+              <a href="tel:+33123456789" class="text-gray-400 hover:text-white transition-colors">
+                +33 1 23 45 67 89
+              </a>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-gray-500" aria-hidden="true">📍</span>
+              <span class="text-gray-400">París, Francia</span>
+            </li>
+          </ul>
+
+          <!-- Redes sociales -->
+          <div class="flex gap-3 mt-4">
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Instagram"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="4" />
+                <circle cx="12" cy="10" r="3" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Facebook"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+                <rect x="4" y="2" width="16" height="4" />
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Pinterest"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <rect x="2" y="2" width="20" height="20" rx="10" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-gray-800 my-8" />
+      <div class="text-center text-xs text-gray-500">
+        &copy; 2025 Maison Élan. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Script: menú móvil toggle (JavaScript mínimo y único) -->
+  <script>
+    (function() {
+      var toggle = document.getElementById('menu-toggle');
+      var menu   = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function() {
+          var isOpen = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>

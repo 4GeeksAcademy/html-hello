@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito de compras — Maison Élan | Moda Francesa</title>
+  <meta
+    name="description"
+    content="Revisa tu carrito de compras en Maison Élan. Tres artículos seleccionados: Abrigo Estructurado, Camisa de Lino y Bolso Bandolera. Moda francesa minimalista."
+  />
+  <meta
+    name="keywords"
+    content="carrito compras, Maison Élan, moda francesa, abrigo lana merino, camisa lino, bolso bandolera, pago online"
+  />
+  <meta name="author" content="Maison Élan" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://maisonelan.com/carrito.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Carrito de compras — Maison Élan" />
+  <meta
+    property="og:description"
+    content="Revisa los artículos seleccionados antes de finalizar tu compra."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maisonelan.com/carrito.html" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Maison Élan" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Carrito de compras — Maison Élan" />
+  <meta
+    name="twitter:description"
+    content="Revisa los artículos seleccionados antes de finalizar tu compra."
+  />
+
+  <!-- JSON‑LD Schema.org — CheckoutPage con ItemList -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CheckoutPage",
+      "name": "Carrito de compras Maison Élan",
+      "description": "Revisa los artículos seleccionados antes de finalizar tu compra.",
+      "url": "https://maisonelan.com/carrito.html",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Product",
+              "name": "Abrigo Estructurado",
+              "sku": "ME-ABR-001",
+              "offers": {
+                "@type": "Offer",
+                "price": "240.00",
+                "priceCurrency": "EUR"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Product",
+              "name": "Camisa de Lino",
+              "sku": "ME-CAM-002",
+              "offers": {
+                "@type": "Offer",
+                "price": "95.00",
+                "priceCurrency": "EUR"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Product",
+              "name": "Bolso Bandolera",
+              "sku": "ME-ACC-004",
+              "offers": {
+                "@type": "Offer",
+                "price": "180.00",
+                "priceCurrency": "EUR"
+              }
+            }
+          }
+        ]
+      }
+    }
+  </script>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter + Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* Tipografía base */
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    /* Transiciones suaves */
+    a, button {
+      transition: all 0.2s ease;
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-900 antialiased">
+
+  <!-- ══════════════════════════════════════════════
+       HEADER / NAV (REUTILIZABLE — mismo bloque que
+       en index.html, catalogo.html, producto.html)
+       ══════════════════════════════════════════════ -->
+  <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4 gap-4">
+
+        <!-- Logo -->
+        <a
+          href="index.html"
+          class="text-2xl font-serif font-bold tracking-tight text-gray-900 hover:text-gray-600"
+        >
+          Maison&nbsp;Élan
+        </a>
+
+        <!-- Navegación principal (escritorio) -->
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium"
+          aria-label="Navegación principal"
+        >
+          <a
+            href="catalogo.html"
+            class="text-gray-700 hover:text-black border-b-2 border-transparent hover:border-black pb-0.5"
+          >
+            Catálogo
+          </a>
+          <a href="catalogo.html?categoria=calzado" class="text-gray-700 hover:text-black">
+            Calzado
+          </a>
+          <a href="catalogo.html?categoria=camisas" class="text-gray-700 hover:text-black">
+            Camisas
+          </a>
+          <a href="catalogo.html?categoria=pantalones" class="text-gray-700 hover:text-black">
+            Pantalones
+          </a>
+          <a href="catalogo.html?categoria=accesorios" class="text-gray-700 hover:text-black">
+            Accesorios
+          </a>
+        </nav>
+
+        <!-- Acciones: buscar, cuenta, carrito -->
+        <div class="flex items-center gap-3">
+
+          <!-- Buscador (escritorio) -->
+          <form
+            action="catalogo.html"
+            method="get"
+            role="search"
+            class="hidden md:flex relative items-center"
+          >
+            <label for="search-desktop" class="sr-only">Buscar productos</label>
+            <input
+              id="search-desktop"
+              type="search"
+              name="q"
+              placeholder="Buscar…"
+              class="w-40 lg:w-56 text-sm border border-gray-300 rounded-full py-1.5 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+            />
+          </form>
+
+          <!-- Icono cuenta de usuario -->
+          <a href="#" class="text-gray-600 hover:text-black" aria-label="Mi cuenta">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="7" r="4.5" />
+              <path d="M6,13 L18,13 L12,20 L6,13 L18,13" stroke-linejoin="round" />
+              <circle cx="12" cy="16" r="4" />
+            </svg>
+          </a>
+
+          <!-- Icono carrito con badge -->
+          <a
+            href="carrito.html"
+            class="relative text-gray-600 hover:text-black"
+            aria-label="Carrito de compras (3 artículos)"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <rect x="3" y="3" width="18" height="14" rx="2" />
+              <rect x="8" y="0" width="8" height="3" rx="1" />
+            </svg>
+            <span
+              class="absolute -top-1.5 -right-1.5 bg-gray-900 text-white text-[10px] font-bold leading-none w-4 h-4 rounded-full flex items-center justify-center"
+              aria-label="3 artículos"
+            >3</span>
+          </a>
+
+          <!-- Botón menú móvil (hamburguesa) -->
+          <button
+            id="menu-toggle"
+            class="md:hidden p-1 text-gray-700 hover:text-black"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú móvil (oculto por defecto) -->
+    <div
+      id="mobile-menu"
+      class="md:hidden hidden border-t border-gray-200 bg-white shadow-lg"
+      role="navigation"
+      aria-label="Navegación móvil"
+    >
+      <div class="max-w-7xl mx-auto px-4 py-4 space-y-3 text-sm">
+        <form action="catalogo.html" method="get" role="search" class="mb-3">
+          <label for="search-mobile" class="sr-only">Buscar productos</label>
+          <input
+            id="search-mobile"
+            type="search"
+            name="q"
+            placeholder="Buscar productos…"
+            class="w-full text-sm border border-gray-300 rounded-full py-2 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900"
+          />
+        </form>
+        <a
+          href="catalogo.html"
+          class="block py-2 px-3 font-medium text-gray-800 hover:bg-gray-100 rounded"
+        >Catálogo</a>
+        <a
+          href="catalogo.html?categoria=calzado"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Calzado</a>
+        <a
+          href="catalogo.html?categoria=camisas"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Camisas</a>
+        <a
+          href="catalogo.html?categoria=pantalones"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Pantalones</a>
+        <a
+          href="catalogo.html?categoria=accesorios"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Accesorios</a>
+        <hr class="my-2 border-gray-200" />
+        <a
+          href="#"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Mi cuenta</a>
+        <a
+          href="carrito.html"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Carrito (3)</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+    <!-- ══════════════════════════════════════════════
+         CARRITO DE COMPRAS
+         ══════════════════════════════════════════════ -->
+
+    <!-- Hero interno / cabecera de página -->
+    <section class="bg-gray-50 border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+        <span class="text-xs uppercase tracking-[0.15em] text-gray-500">Tu selección</span>
+        <h1 class="text-3xl lg:text-5xl font-serif font-bold mt-2">
+          Carrito
+        </h1>
+        <p class="text-sm lg:text-base text-gray-600 max-w-2xl mt-3">
+          Revisa los artículos que has seleccionado antes de finalizar tu compra.
+        </p>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+      <div class="lg:grid lg:grid-cols-3 lg:gap-10">
+
+        <!-- ─── Lista de artículos (2/3 de ancho en escritorio) ─── -->
+        <div class="lg:col-span-2 space-y-8">
+
+          <!-- ═══ Artículo 1: Abrigo Estructurado ═══ -->
+          <article class="flex flex-col sm:flex-row gap-4 sm:gap-6 border-b border-gray-200 pb-6">
+            <!-- Imagen -->
+            <div class="w-full sm:w-24 sm:h-28 bg-gray-100 rounded-xl overflow-hidden flex-shrink-0">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='160'%3E%3Crect width='120' height='160' fill='%23e5e7eb'/%3E%3Crect x='20' y='20' width='80' height='120' rx='10' fill='%232a2a2a'/%3E%3C/svg%3E"
+                alt="Abrigo Estructurado de lana merino en color negro, vista frontal. Maison Élan."
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <!-- Detalles -->
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h2 class="text-base font-semibold text-gray-900">Abrigo Estructurado</h2>
+                  <p class="text-sm text-gray-500 mt-0.5">Talla: S · Color: Negro</p>
+                  <p class="text-xs text-gray-400 mt-0.5">SKU: ME-ABR-001</p>
+                </div>
+                <span class="text-base font-medium text-gray-900 whitespace-nowrap">240&nbsp;€</span>
+              </div>
+              <!-- Controles: cantidad + eliminar -->
+              <div class="flex flex-wrap items-center gap-3 mt-3">
+                <div class="flex items-center gap-1" role="group" aria-label="Cambiar cantidad del Abrigo Estructurado">
+                  <button
+                    class="border border-gray-300 text-gray-500 w-8 h-8 rounded-full hover:bg-gray-100 cursor-pointer text-sm leading-none flex items-center justify-center"
+                    aria-label="Reducir cantidad del Abrigo Estructurado"
+                  >−</button>
+                  <span
+                    class="inline-flex items-center justify-center w-9 h-9 bg-gray-100 text-gray-900 font-medium text-sm rounded-full"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >2</span>
+                  <button
+                    class="border border-gray-300 text-gray-500 w-8 h-8 rounded-full hover:bg-gray-100 cursor-pointer text-sm leading-none flex items-center justify-center"
+                    aria-label="Aumentar cantidad del Abrigo Estructurado"
+                  >+</button>
+                </div>
+                <span class="text-sm font-medium text-gray-700">Subtotal: <span class="text-gray-900">480&nbsp;€</span></span>
+                <button
+                  class="text-xs text-gray-400 hover:text-red-500 underline cursor-pointer ml-auto"
+                  aria-label="Eliminar Abrigo Estructurado del carrito"
+                >Eliminar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ═══ Artículo 2: Camisa de Lino ═══ -->
+          <article class="flex flex-col sm:flex-row gap-4 sm:gap-6 border-b border-gray-200 pb-6">
+            <!-- Imagen -->
+            <div class="w-full sm:w-24 sm:h-28 bg-gray-100 rounded-xl overflow-hidden flex-shrink-0">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='160'%3E%3Crect width='120' height='160' fill='%23e5e7eb'/%3E%3Crect x='20' y='30' width='80' height='100' rx='8' fill='%23f0f0f0'/%3E%3C/svg%3E"
+                alt="Camisa de Lino francés en color blanco, corte clásico. Maison Élan."
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <!-- Detalles -->
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h2 class="text-base font-semibold text-gray-900">Camisa de Lino</h2>
+                  <p class="text-sm text-gray-500 mt-0.5">Talla: M · Color: Blanco</p>
+                  <p class="text-xs text-gray-400 mt-0.5">SKU: ME-CAM-002</p>
+                </div>
+                <span class="text-base font-medium text-gray-900 whitespace-nowrap">95&nbsp;€</span>
+              </div>
+              <!-- Controles: cantidad + eliminar -->
+              <div class="flex flex-wrap items-center gap-3 mt-3">
+                <div class="flex items-center gap-1" role="group" aria-label="Cambiar cantidad de la Camisa de Lino">
+                  <button
+                    class="border border-gray-300 text-gray-500 w-8 h-8 rounded-full hover:bg-gray-100 cursor-pointer text-sm leading-none flex items-center justify-center"
+                    aria-label="Reducir cantidad de la Camisa de Lino"
+                  >−</button>
+                  <span
+                    class="inline-flex items-center justify-center w-9 h-9 bg-gray-100 text-gray-900 font-medium text-sm rounded-full"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >1</span>
+                  <button
+                    class="border border-gray-300 text-gray-500 w-8 h-8 rounded-full hover:bg-gray-100 cursor-pointer text-sm leading-none flex items-center justify-center"
+                    aria-label="Aumentar cantidad de la Camisa de Lino"
+                  >+</button>
+                </div>
+                <span class="text-sm font-medium text-gray-700">Subtotal: <span class="text-gray-900">95&nbsp;€</span></span>
+                <button
+                  class="text-xs text-gray-400 hover:text-red-500 underline cursor-pointer ml-auto"
+                  aria-label="Eliminar Camisa de Lino del carrito"
+                >Eliminar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ═══ Artículo 3: Bolso Bandolera ═══ -->
+          <article class="flex flex-col sm:flex-row gap-4 sm:gap-6 pb-6">
+            <!-- Imagen -->
+            <div class="w-full sm:w-24 sm:h-28 bg-gray-100 rounded-xl overflow-hidden flex-shrink-0">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='160'%3E%3Crect width='120' height='160' fill='%23e5e7eb'/%3E%3Crect x='25' y='25' width='70' height='70' rx='12' fill='%23d4c9b8'/%3E%3Crect x='30' y='30' width='60' height='20' rx='5' fill='%23c4b8a0'/%3E%3C/svg%3E"
+                alt="Bolso Bandolera de piel vegana en color marfil, diseño minimalista. Maison Élan."
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <!-- Detalles -->
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h2 class="text-base font-semibold text-gray-900">Bolso Bandolera</h2>
+                  <p class="text-sm text-gray-500 mt-0.5">Color: Marfil</p>
+                  <p class="text-xs text-gray-400 mt-0.5">SKU: ME-ACC-004</p>
+                </div>
+                <span class="text-base font-medium text-gray-900 whitespace-nowrap">180&nbsp;€</span>
+              </div>
+              <!-- Controles: cantidad + eliminar -->
+              <div class="flex flex-wrap items-center gap-3 mt-3">
+                <div class="flex items-center gap-1" role="group" aria-label="Cambiar cantidad del Bolso Bandolera">
+                  <button
+                    class="border border-gray-300 text-gray-500 w-8 h-8 rounded-full hover:bg-gray-100 cursor-pointer text-sm leading-none flex items-center justify-center"
+                    aria-label="Reducir cantidad del Bolso Bandolera"
+                  >−</button>
+                  <span
+                    class="inline-flex items-center justify-center w-9 h-9 bg-gray-100 text-gray-900 font-medium text-sm rounded-full"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >1</span>
+                  <button
+                    class="border border-gray-300 text-gray-500 w-8 h-8 rounded-full hover:bg-gray-100 cursor-pointer text-sm leading-none flex items-center justify-center"
+                    aria-label="Aumentar cantidad del Bolso Bandolera"
+                  >+</button>
+                </div>
+                <span class="text-sm font-medium text-gray-700">Subtotal: <span class="text-gray-900">180&nbsp;€</span></span>
+                <button
+                  class="text-xs text-gray-400 hover:text-red-500 underline cursor-pointer ml-auto"
+                  aria-label="Eliminar Bolso Bandolera del carrito"
+                >Eliminar</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Enlace para seguir comprando -->
+          <div class="mt-6 pt-4">
+            <a
+              href="catalogo.html"
+              class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-700 hover:text-black transition-colors"
+            >
+              <span aria-hidden="true" class="text-base">&larr;</span>
+              Seguir comprando
+            </a>
+          </div>
+        </div>
+
+        <!-- ─── Resumen / Total (1/3 de ancho en escritorio) ─── -->
+        <aside class="bg-gray-50 rounded-2xl p-6 lg:p-8 mt-8 lg:mt-0" aria-label="Resumen de compra">
+          <h2 class="text-lg lg:text-xl font-serif font-bold mb-5">Resumen</h2>
+
+          <!-- Desglose de productos en el resumen -->
+          <div class="space-y-2 text-sm text-gray-600">
+            <div class="flex justify-between">
+              <span>2× Abrigo Estructurado</span>
+              <span class="text-gray-900 font-medium">480&nbsp;€</span>
+            </div>
+            <div class="flex justify-between">
+              <span>1× Camisa de Lino</span>
+              <span class="text-gray-900 font-medium">95&nbsp;€</span>
+            </div>
+            <div class="flex justify-between">
+              <span>1× Bolso Bandolera</span>
+              <span class="text-gray-900 font-medium">180&nbsp;€</span>
+            </div>
+          </div>
+
+          <hr class="my-5 border-gray-300" />
+
+          <!-- Subtotal -->
+          <div class="flex justify-between text-sm">
+            <span class="text-gray-600">Subtotal</span>
+            <span class="text-gray-900 font-medium">755&nbsp;€</span>
+          </div>
+
+          <!-- Envío -->
+          <div class="flex justify-between text-sm mt-2">
+            <span class="text-gray-600">Envío</span>
+            <span class="text-green-600 font-medium">Gratis</span>
+          </div>
+
+          <!-- Descuento (opcional) -->
+          <div class="flex justify-between text-sm mt-2">
+            <span class="text-gray-600">Descuento</span>
+            <span class="text-gray-500">—</span>
+          </div>
+
+          <hr class="my-5 border-gray-300" />
+
+          <!-- Total -->
+          <div class="flex justify-between text-base lg:text-lg font-semibold">
+            <span class="text-gray-800">Total</span>
+            <span class="text-gray-900">755&nbsp;€</span>
+          </div>
+
+          <!-- Botón a checkout -->
+          <a
+            href="checkout.html"
+            class="block w-full mt-6 bg-gray-900 text-white text-center font-medium text-sm px-6 py-3.5 rounded-full hover:bg-gray-700 transition-colors"
+          >
+            Proceder al pago
+          </a>
+
+          <!-- Aceptamos -->
+          <div class="flex items-center justify-center gap-2 mt-4 text-xs text-gray-400">
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Visa"></span>
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="Mastercard"></span>
+            <span class="inline-block w-8 h-5 bg-gray-200 rounded" aria-label="PayPal"></span>
+            <span class="text-gray-500 ml-1">y más</span>
+          </div>
+
+          <!-- Badges de servicio -->
+          <ul class="mt-5 space-y-1.5 text-xs text-gray-500">
+            <li class="flex items-center gap-1.5">
+              <span class="text-green-600" aria-hidden="true">✓</span>
+              Envío gratuito a partir de 150&nbsp;€
+            </li>
+            <li class="flex items-center gap-1.5">
+              <span class="text-green-600" aria-hidden="true">✓</span>
+              Devoluciones gratuitas en 30&nbsp;días
+            </li>
+            <li class="flex items-center gap-1.5">
+              <span class="text-green-600" aria-hidden="true">✓</span>
+              Pago seguro con cifrado SSL
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER (REUTILIZABLE — mismo bloque que en
+       index.html, catalogo.html, producto.html)
+       ══════════════════════════════════════════════ -->
+  <footer class="bg-gray-900 text-gray-300 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+
+        <!-- Marca -->
+        <div>
+          <a
+            href="index.html"
+            class="text-xl font-serif font-bold text-white tracking-tight block mb-3"
+          >
+            Maison&nbsp;Élan
+          </a>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Moda francesa con alma minimalista.<br />
+            Confeccionado con atención al detalle<br />
+            y compromiso con la calidad.
+          </p>
+        </div>
+
+        <!-- Categorías -->
+        <div>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Categorías
+          </h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="catalogo.html?categoria=calzado" class="text-gray-400 hover:text-white transition-colors">
+                Calzado
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=camisas" class="text-gray-400 hover:text-white transition-colors">
+                Camisas
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=pantalones" class="text-gray-400 hover:text-white transition-colors">
+                Pantalones
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=accesorios" class="text-gray-400 hover:text-white transition-colors">
+                Accesorios
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Legal
+          </h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Términos y condiciones
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Política de privacidad
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Sobre la marca
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Contacto
+          </h4>
+          <ul class="space-y-2 text-sm">
+            <li class="flex items-start gap-2">
+              <span class="text-gray-500" aria-hidden="true">✉</span>
+              <a href="mailto:bonjour@maisonelan.com" class="text-gray-400 hover:text-white transition-colors">
+                bonjour@maisonelan.com
+              </a>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-gray-500" aria-hidden="true">📞</span>
+              <a href="tel:+33123456789" class="text-gray-400 hover:text-white transition-colors">
+                +33 1 23 45 67 89
+              </a>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-gray-500" aria-hidden="true">📍</span>
+              <span class="text-gray-400">París, Francia</span>
+            </li>
+          </ul>
+
+          <!-- Redes sociales -->
+          <div class="flex gap-3 mt-4">
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Instagram"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="4" />
+                <circle cx="12" cy="10" r="3" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Facebook"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+                <rect x="4" y="2" width="16" height="4" />
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Pinterest"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <rect x="2" y="2" width="20" height="20" rx="10" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-gray-800 my-8" />
+      <div class="text-center text-xs text-gray-500">
+        &copy; 2025 Maison Élan. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Script: menú móvil toggle (JavaScript mínimo y único) -->
+  <script>
+    (function() {
+      var toggle = document.getElementById('menu-toggle');
+      var menu   = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function() {
+          var isOpen = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
