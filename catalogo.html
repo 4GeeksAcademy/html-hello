@@ -3,33 +3,64 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catálogo — Maison Élan</title>
+  <title>Catálogo — Maison Élan | Moda Francesa</title>
   <meta
     name="description"
-    content="Explora el catálogo completo de Maison Élan: calzado, camisas, pantalones y accesorios de moda francesa."
+    content="Catálogo completo de Maison Élan: calzado, camisas, pantalones y accesorios de moda francesa minimalista. Filtra por categoría y talla."
   />
+  <meta
+    name="keywords"
+    content="catálogo moda francesa, ropa minimalista, Maison Élan, calzado, camisas, pantalones, accesorios, tallas XS a XL"
+  />
+  <meta name="author" content="Maison Élan" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://maisonelan.com/catalogo.html" />
 
+  <!-- Open Graph -->
   <meta property="og:title" content="Catálogo — Maison Élan" />
-  <meta property="og:description" content="Explora nuestra colección de moda francesa." />
+  <meta
+    property="og:description"
+    content="Explora nuestra colección de moda francesa. Filtra por categoría y talla."
+  />
+  <meta property="og:type" content="website" />
   <meta property="og:url" content="https://maisonelan.com/catalogo.html" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="Maison Élan" />
 
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Catálogo — Maison Élan" />
+  <meta
+    name="twitter:description"
+    content="Explora nuestra colección de moda francesa."
+  />
+
+  <!-- JSON‑LD Schema.org — CollectionPage -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Catálogo Maison Élan",
-      "description": "Catálogo completo de ropa y accesorios.",
+      "description": "Catálogo completo de ropa y accesorios de moda francesa.",
       "url": "https://maisonelan.com/catalogo.html",
       "mainEntity": {
         "@type": "ItemList",
-        "itemListElement": []
+        "numberOfItems": 20,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "url": "https://maisonelan.com/producto.html?id=1" },
+          { "@type": "ListItem", "position": 2, "url": "https://maisonelan.com/producto.html?id=2" },
+          { "@type": "ListItem", "position": 3, "url": "https://maisonelan.com/producto.html?id=3" },
+          { "@type": "ListItem", "position": 4, "url": "https://maisonelan.com/producto.html?id=4" },
+          { "@type": "ListItem", "position": 5, "url": "https://maisonelan.com/producto.html?id=5" }
+        ]
       }
     }
   </script>
 
+  <!-- Tailwind CSS (CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter + Playfair Display -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -38,57 +69,140 @@
   />
 
   <style>
-    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
-    h1, h2, h3, h4, .font-serif { font-family: 'Playfair Display', Georgia, serif; }
-    a, button { transition: all 0.2s ease; }
+    /* Tipografía base */
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    /* Transiciones suaves */
+    a, button {
+      transition: all 0.2s ease;
+    }
   </style>
 </head>
 
 <body class="bg-white text-gray-900 antialiased">
 
-  <!-- ════════════════════════════════════════════
-       HEADER (idéntico al de index.html)
-       ════════════════════════════════════════════ -->
+  <!-- ══════════════════════════════════════════════
+       HEADER / NAV (REUTILIZABLE — mismo bloque que
+       en index.html)
+       ══════════════════════════════════════════════ -->
   <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between py-4 gap-4">
 
-        <a href="index.html" class="text-2xl font-serif font-bold tracking-tight text-gray-900 hover:text-gray-600">
+        <!-- Logo -->
+        <a
+          href="index.html"
+          class="text-2xl font-serif font-bold tracking-tight text-gray-900 hover:text-gray-600"
+        >
           Maison&nbsp;Élan
         </a>
 
-        <nav class="hidden md:flex items-center gap-8 text-sm font-medium" aria-label="Navegación principal">
-          <a href="catalogo.html" class="text-gray-700 hover:text-black border-b-2 border-transparent hover:border-black pb-0.5">Catálogo</a>
-          <a href="catalogo.html?categoria=calzado" class="text-gray-700 hover:text-black">Calzado</a>
-          <a href="catalogo.html?categoria=camisas" class="text-gray-700 hover:text-black">Camisas</a>
-          <a href="catalogo.html?categoria=pantalones" class="text-gray-700 hover:text-black">Pantalones</a>
-          <a href="catalogo.html?categoria=accesorios" class="text-gray-700 hover:text-black">Accesorios</a>
+        <!-- Navegación principal (escritorio) -->
+        <nav
+          class="hidden md:flex items-center gap-8 text-sm font-medium"
+          aria-label="Navegación principal"
+        >
+          <a
+            href="catalogo.html"
+            class="text-gray-900 hover:text-black border-b-2 border-black pb-0.5"
+          >
+            Catálogo
+          </a>
+          <a href="catalogo.html?categoria=calzado" class="text-gray-700 hover:text-black">
+            Calzado
+          </a>
+          <a href="catalogo.html?categoria=camisas" class="text-gray-700 hover:text-black">
+            Camisas
+          </a>
+          <a href="catalogo.html?categoria=pantalones" class="text-gray-700 hover:text-black">
+            Pantalones
+          </a>
+          <a href="catalogo.html?categoria=accesorios" class="text-gray-700 hover:text-black">
+            Accesorios
+          </a>
         </nav>
 
+        <!-- Acciones: buscar, cuenta, carrito -->
         <div class="flex items-center gap-3">
-          <form action="catalogo.html" method="get" role="search" class="hidden md:flex relative items-center">
+
+          <!-- Buscador (escritorio) -->
+          <form
+            action="catalogo.html"
+            method="get"
+            role="search"
+            class="hidden md:flex relative items-center"
+          >
             <label for="search-desktop" class="sr-only">Buscar productos</label>
-            <input id="search-desktop" type="search" name="q" placeholder="Buscar…" class="w-40 lg:w-56 text-sm border border-gray-300 rounded-full py-1.5 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent" />
+            <input
+              id="search-desktop"
+              type="search"
+              name="q"
+              placeholder="Buscar…"
+              class="w-40 lg:w-56 text-sm border border-gray-300 rounded-full py-1.5 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent"
+            />
           </form>
 
+          <!-- Icono cuenta de usuario -->
           <a href="#" class="text-gray-600 hover:text-black" aria-label="Mi cuenta">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
               <circle cx="12" cy="7" r="4.5" />
               <path d="M6,13 L18,13 L12,20 L6,13 L18,13" stroke-linejoin="round" />
               <circle cx="12" cy="16" r="4" />
             </svg>
           </a>
 
-          <a href="carrito.html" class="relative text-gray-600 hover:text-black" aria-label="Carrito de compras (3 artículos)">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <!-- Icono carrito con badge -->
+          <a
+            href="carrito.html"
+            class="relative text-gray-600 hover:text-black"
+            aria-label="Carrito de compras (3 artículos)"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
               <rect x="3" y="3" width="18" height="14" rx="2" />
               <rect x="8" y="0" width="8" height="3" rx="1" />
             </svg>
-            <span class="absolute -top-1.5 -right-1.5 bg-gray-900 text-white text-[10px] font-bold leading-none w-4 h-4 rounded-full flex items-center justify-center" aria-label="3 artículos">3</span>
+            <span
+              class="absolute -top-1.5 -right-1.5 bg-gray-900 text-white text-[10px] font-bold leading-none w-4 h-4 rounded-full flex items-center justify-center"
+              aria-label="3 artículos"
+            >3</span>
           </a>
 
-          <button id="menu-toggle" class="md:hidden p-1 text-gray-700 hover:text-black" aria-label="Abrir menú de navegación" aria-expanded="false">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <!-- Botón menú móvil (hamburguesa) -->
+          <button
+            id="menu-toggle"
+            class="md:hidden p-1 text-gray-700 hover:text-black"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
               <line x1="4" y1="6" x2="20" y2="6" />
               <line x1="4" y1="12" x2="20" y2="12" />
               <line x1="4" y1="18" x2="20" y2="18" />
@@ -98,229 +212,721 @@
       </div>
     </div>
 
-    <div id="mobile-menu" class="md:hidden hidden border-t border-gray-200 bg-white shadow-lg" role="navigation" aria-label="Navegación móvil">
+    <!-- Menú móvil (oculto por defecto) -->
+    <div
+      id="mobile-menu"
+      class="md:hidden hidden border-t border-gray-200 bg-white shadow-lg"
+      role="navigation"
+      aria-label="Navegación móvil"
+    >
       <div class="max-w-7xl mx-auto px-4 py-4 space-y-3 text-sm">
         <form action="catalogo.html" method="get" role="search" class="mb-3">
           <label for="search-mobile" class="sr-only">Buscar productos</label>
-          <input id="search-mobile" type="search" name="q" placeholder="Buscar productos…" class="w-full text-sm border border-gray-300 rounded-full py-2 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900" />
+          <input
+            id="search-mobile"
+            type="search"
+            name="q"
+            placeholder="Buscar productos…"
+            class="w-full text-sm border border-gray-300 rounded-full py-2 px-4 focus:outline-none focus:ring-2 focus:ring-gray-900"
+          />
         </form>
-        <a href="catalogo.html" class="block py-2 px-3 font-medium text-gray-800 hover:bg-gray-100 rounded">Catálogo</a>
-        <a href="catalogo.html?categoria=calzado" class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded">Calzado</a>
-        <a href="catalogo.html?categoria=camisas" class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded">Camisas</a>
-        <a href="catalogo.html?categoria=pantalones" class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded">Pantalones</a>
-        <a href="catalogo.html?categoria=accesorios" class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded">Accesorios</a>
+        <a
+          href="catalogo.html"
+          class="block py-2 px-3 font-medium text-gray-800 hover:bg-gray-100 rounded"
+        >Catálogo</a>
+        <a
+          href="catalogo.html?categoria=calzado"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Calzado</a>
+        <a
+          href="catalogo.html?categoria=camisas"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Camisas</a>
+        <a
+          href="catalogo.html?categoria=pantalones"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Pantalones</a>
+        <a
+          href="catalogo.html?categoria=accesorios"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Accesorios</a>
         <hr class="my-2 border-gray-200" />
-        <a href="#" class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded">Mi cuenta</a>
-        <a href="carrito.html" class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded">Carrito (3)</a>
+        <a
+          href="#"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Mi cuenta</a>
+        <a
+          href="carrito.html"
+          class="block py-2 px-3 text-gray-600 hover:bg-gray-100 rounded"
+        >Carrito (3)</a>
       </div>
     </div>
   </header>
 
 
   <main>
-    <!-- ════════════════════════════════════════════
-         CATÁLOGO — Listado de productos
-         ════════════════════════════════════════════ -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
-      <div class="mb-10">
-        <span class="text-xs uppercase tracking-[0.15em] text-gray-400">Explora</span>
-        <h1 class="text-3xl lg:text-4xl font-serif font-bold mt-1">Catálogo</h1>
-      </div>
+    <!-- ══════════════════════════════════════════════
+         CATÁLOGO — Listado completo de productos
+         ══════════════════════════════════════════════ -->
 
-      <!-- Filtros de categoría -->
-      <div class="flex flex-wrap gap-2 mb-10">
-        <a href="catalogo.html" class="inline-block bg-gray-900 text-white text-xs font-medium px-5 py-2 rounded-full hover:bg-gray-700 transition-colors">Todos</a>
-        <a href="catalogo.html?categoria=calzado" class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-5 py-2 rounded-full hover:bg-gray-100 transition-colors">Calzado</a>
-        <a href="catalogo.html?categoria=camisas" class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-5 py-2 rounded-full hover:bg-gray-100 transition-colors">Camisas</a>
-        <a href="catalogo.html?categoria=pantalones" class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-5 py-2 rounded-full hover:bg-gray-100 transition-colors">Pantalones</a>
-        <a href="catalogo.html?categoria=accesorios" class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-5 py-2 rounded-full hover:bg-gray-100 transition-colors">Accesorios</a>
+    <!-- Hero interno / cabecera de página -->
+    <section class="bg-gray-50 border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+        <span class="text-xs uppercase tracking-[0.15em] text-gray-500">Colección 2025</span>
+        <h1 class="text-3xl lg:text-5xl font-serif font-bold mt-2">
+          Catálogo completo
+        </h1>
+        <p class="text-sm lg:text-base text-gray-600 max-w-2xl mt-3">
+          Descubre nuestra selección de prendas y accesorios franceses.
+          Cada pieza está confeccionada con tejidos nobles y atención al detalle.
+        </p>
       </div>
+    </section>
 
-      <!-- Grid de productos -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Producto 1 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+    <!-- Barra de filtros -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-8">
+      <div class="flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-6">
+
+        <!-- Filtro: Categoría -->
+        <fieldset class="flex-1">
+          <legend class="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">Categoría</legend>
+          <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por categoría">
+            <a
+              href="catalogo.html"
+              class="inline-block bg-gray-900 text-white text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-700 transition-colors"
+            >Todos</a>
+            <a
+              href="catalogo.html?categoria=calzado"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >Calzado</a>
+            <a
+              href="catalogo.html?categoria=camisas"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >Camisas</a>
+            <a
+              href="catalogo.html?categoria=pantalones"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >Pantalones</a>
+            <a
+              href="catalogo.html?categoria=accesorios"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >Accesorios</a>
+          </div>
+        </fieldset>
+
+        <!-- Filtro: Talla -->
+        <fieldset>
+          <legend class="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-2">Talla</legend>
+          <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por talla">
+            <a
+              href="catalogo.html?talla=xs"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-3.5 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >XS</a>
+            <a
+              href="catalogo.html?talla=s"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >S</a>
+            <a
+              href="catalogo.html?talla=m"
+              class="inline-block bg-gray-900 text-white text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-700 transition-colors"
+            >M</a>
+            <a
+              href="catalogo.html?talla=l"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-4 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >L</a>
+            <a
+              href="catalogo.html?talla=xl"
+              class="inline-block border border-gray-300 text-gray-600 text-xs font-medium px-3.5 py-1.5 rounded-full hover:bg-gray-100 hover:border-gray-400 transition-colors"
+            >XL</a>
+          </div>
+        </fieldset>
+
+        <!-- Resultados / ordenar -->
+        <div class="text-xs text-gray-400 lg:text-right flex-1">
+          <span class="font-medium text-gray-700">20</span> productos
+          &middot;
+          <label for="sort-by" class="sr-only">Ordenar por</label>
+          <select
+            id="sort-by"
+            class="text-xs border border-gray-300 rounded-full py-1 px-3 bg-white focus:outline-none focus:ring-2 focus:ring-gray-900"
+          >
+            <option>Más recientes</option>
+            <option>Precio: menor a mayor</option>
+            <option>Precio: mayor a menor</option>
+            <option>Más vendidos</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid de productos: 4×5 = 20 productos -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-6">
+
+        <!-- ────────────── 1 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=1" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EAbrigo Estructurado%3C/text%3E%3C/svg%3E"
+                alt="Abrigo Estructurado de lana merino en color negro, colección Otoño 2025 Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Abrigo Estructurado</h2>
-              <p class="text-sm text-gray-500">Lana merino · Otoño 2025</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Abrigos</span>
+              <h2 class="text-base font-semibold mt-1">Abrigo Estructurado</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L</p>
               <span class="block text-base font-medium text-gray-900 mt-2">240&nbsp;€</span>
             </div>
           </a>
         </article>
 
-        <!-- Producto 2 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+        <!-- ────────────── 2 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=2" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3ECamisa de Lino%3C/text%3E%3C/svg%3E"
+                alt="Camisa de lino francés en color blanco, corte clásico Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Camisa de Lino</h2>
-              <p class="text-sm text-gray-500">Lino francés · Corte clásico</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Camisas</span>
+              <h2 class="text-base font-semibold mt-1">Camisa de Lino</h2>
+              <p class="text-sm text-gray-500">Tallas XS, S, M, L, XL</p>
               <span class="block text-base font-medium text-gray-900 mt-2">95&nbsp;€</span>
             </div>
           </a>
         </article>
 
-        <!-- Producto 3 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+        <!-- ────────────── 3 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=3" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EPantalón Palazzo%3C/text%3E%3C/svg%3E"
+                alt="Pantalón Palazzo de tejido fluido en color marfil, tiro alto Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Pantalón Palazzo</h2>
-              <p class="text-sm text-gray-500">Tejido fluido · Tiro alto</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Pantalones</span>
+              <h2 class="text-base font-semibold mt-1">Pantalón Palazzo</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L</p>
               <span class="block text-base font-medium text-gray-900 mt-2">120&nbsp;€</span>
             </div>
           </a>
         </article>
 
-        <!-- Producto 4 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+        <!-- ────────────── 4 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=4" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EBolso Bandolera%3C/text%3E%3C/svg%3E"
+                alt="Bolso bandolera de piel vegana en color marfil, diseño minimalista Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Bolso Bandolera</h2>
-              <p class="text-sm text-gray-500">Piel vegana · Diseño minimalista</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Accesorios</span>
+              <h2 class="text-base font-semibold mt-1">Bolso Bandolera</h2>
+              <p class="text-sm text-gray-500">Única talla</p>
               <span class="block text-base font-medium text-gray-900 mt-2">180&nbsp;€</span>
             </div>
           </a>
         </article>
 
-        <!-- Producto 5 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+        <!-- ────────────── 5 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=5" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EGabardina Clásica%3C/text%3E%3C/svg%3E"
+                alt="Gabardina clásica de algodón impermeable en color beige Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Gabardina Clásica</h2>
-              <p class="text-sm text-gray-500">Algodón impermeable</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Abrigos</span>
+              <h2 class="text-base font-semibold mt-1">Gabardina Clásica</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L, XL</p>
               <span class="block text-base font-medium text-gray-900 mt-2">320&nbsp;€</span>
             </div>
           </a>
         </article>
 
-        <!-- Producto 6 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+        <!-- ────────────── 6 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=6" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EJersey de Cachemira%3C/text%3E%3C/svg%3E"
+                alt="Jersey de cachemira con cuello redondo en color gris Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Jersey de Cachemira</h2>
-              <p class="text-sm text-gray-500">Cachemira · Cuello redondo</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Camisas</span>
+              <h2 class="text-base font-semibold mt-1">Jersey de Cachemira</h2>
+              <p class="text-sm text-gray-500">Tallas XS, S, M, L</p>
               <span class="block text-base font-medium text-gray-900 mt-2">190&nbsp;€</span>
             </div>
           </a>
         </article>
 
-        <!-- Producto 7 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+        <!-- ────────────── 7 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=7" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EZapato Oxford%3C/text%3E%3C/svg%3E"
+                alt="Zapato Oxford de cuero con suela de crepé en color negro Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Zapato Oxford</h2>
-              <p class="text-sm text-gray-500">Cuero · Suela de crepé</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Calzado</span>
+              <h2 class="text-base font-semibold mt-1">Zapato Oxford</h2>
+              <p class="text-sm text-gray-500">Tallas 39–44</p>
               <span class="block text-base font-medium text-gray-900 mt-2">260&nbsp;€</span>
             </div>
           </a>
         </article>
 
-        <!-- Producto 8 -->
-        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow">
+        <!-- ────────────── 8 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
           <a href="producto.html?id=8" class="block">
             <div class="aspect-[3/4] bg-gray-100 relative">
-              <div class="absolute inset-0 flex items-center justify-center text-gray-400 text-sm italic p-4 text-center">Imagen del producto</div>
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EFular de Seda%3C/text%3E%3C/svg%3E"
+                alt="Fular de seda natural con estampado geométrico Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
             </div>
             <div class="p-4">
-              <h2 class="text-base font-semibold">Fular de Seda</h2>
-              <p class="text-sm text-gray-500">Seda natural · Estampado</p>
+              <span class="text-xs uppercase tracking-wide text-gray-400">Accesorios</span>
+              <h2 class="text-base font-semibold mt-1">Fular de Seda</h2>
+              <p class="text-sm text-gray-500">Única talla</p>
               <span class="block text-base font-medium text-gray-900 mt-2">85&nbsp;€</span>
             </div>
           </a>
         </article>
+
+        <!-- ────────────── 9 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=9" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EBotines Cuero%3C/text%3E%3C/svg%3E"
+                alt="Botines de cuero marrón con cremallera lateral Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Calzado</span>
+              <h2 class="text-base font-semibold mt-1">Botines de Cuero</h2>
+              <p class="text-sm text-gray-500">Tallas 38–43</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">210&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 10 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=10" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3ECamiseta Algodón%3C/text%3E%3C/svg%3E"
+                alt="Camiseta de algodón orgánico de manga corta en color blanco Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Camisas</span>
+              <h2 class="text-base font-semibold mt-1">Camiseta Algodón</h2>
+              <p class="text-sm text-gray-500">Tallas XS–XL</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">55&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 11 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=11" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EPantalón Recto%3C/text%3E%3C/svg%3E"
+                alt="Pantalón de corte recto en tejido de lana gris Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Pantalones</span>
+              <h2 class="text-base font-semibold mt-1">Pantalón Recto</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L, XL</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">135&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 12 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=12" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3ECintura Piel%3C/text%3E%3C/svg%3E"
+                alt="Cinturón de piel negra con hebilla dorada Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Accesorios</span>
+              <h2 class="text-base font-semibold mt-1">Cinturón de Piel</h2>
+              <p class="text-sm text-gray-500">Tallas 75–105 cm</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">75&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 13 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=13" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3ESombrero Fieltro%3C/text%3E%3C/svg%3E"
+                alt="Sombrero de fieltro negro de ala ancha Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Accesorios</span>
+              <h2 class="text-base font-semibold mt-1">Sombrero de Fieltro</h2>
+              <p class="text-sm text-gray-500">Talla única</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">95&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 14 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=14" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3ECardigan Lana%3C/text%3E%3C/svg%3E"
+                alt="Cárdigan de lana merino en color gris claro con botones frontales Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Camisas</span>
+              <h2 class="text-base font-semibold mt-1">Cárdigan de Lana</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">165&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 15 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=15" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EMocasín Cuero%3C/text%3E%3C/svg%3E"
+                alt="Mocasín de cuero marrón con borla Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Calzado</span>
+              <h2 class="text-base font-semibold mt-1">Mocasín de Cuero</h2>
+              <p class="text-sm text-gray-500">Tallas 39–44</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">195&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 16 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=16" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EBer muda Lana%3C/text%3E%3C/svg%3E"
+                alt="Bermuda de lana gris de corte recto Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Pantalones</span>
+              <h2 class="text-base font-semibold mt-1">Bermuda de Lana</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">110&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 17 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=17" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EBufanda Cachemira%3C/text%3E%3C/svg%3E"
+                alt="Bufanda de cachemira en color burdeos Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Accesorios</span>
+              <h2 class="text-base font-semibold mt-1">Bufanda de Cachemira</h2>
+              <p class="text-sm text-gray-500">Única talla</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">120&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 18 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=18" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EChaqueta Cuero%3C/text%3E%3C/svg%3E"
+                alt="Chaqueta de cuero negro con cremallera asimétrica Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Abrigos</span>
+              <h2 class="text-base font-semibold mt-1">Chaqueta de Cuero</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">390&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 19 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=19" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EPantalón Cargo%3C/text%3E%3C/svg%3E"
+                alt="Pantalón cargo de algodón en color verde oliva Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Pantalones</span>
+              <h2 class="text-base font-semibold mt-1">Pantalón Cargo</h2>
+              <p class="text-sm text-gray-500">Tallas S, M, L, XL</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">145&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- ────────────── 20 ────────────── -->
+        <article class="bg-white rounded-xl overflow-hidden hover:shadow-lg transition-shadow group">
+          <a href="producto.html?id=20" class="block">
+            <div class="aspect-[3/4] bg-gray-100 relative">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect width='400' height='533' fill='%23f3f4f6'/%3E%3Ctext x='200' y='266' text-anchor='middle' fill='%239ca3af' font-size='14' font-family='sans-serif'%3EGafas Sol%3C/text%3E%3C/svg%3E"
+                alt="Gafas de sol con montura dorada y lentes ahumados Maison Élan"
+                class="absolute inset-0 w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="p-4">
+              <span class="text-xs uppercase tracking-wide text-gray-400">Accesorios</span>
+              <h2 class="text-base font-semibold mt-1">Gafas de Sol</h2>
+              <p class="text-sm text-gray-500">Única talla</p>
+              <span class="block text-base font-medium text-gray-900 mt-2">150&nbsp;€</span>
+            </div>
+          </a>
+        </article>
+
       </div>
+
+      <!-- Paginación simple -->
+      <nav class="flex justify-center mt-10 gap-2 text-sm" aria-label="Paginación del catálogo">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-gray-900 text-white font-medium">1</span>
+        <a href="catalogo.html?page=2" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gray-300 text-gray-600 hover:bg-gray-100 transition-colors">2</a>
+        <a href="catalogo.html?page=3" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gray-300 text-gray-600 hover:bg-gray-100 transition-colors">3</a>
+        <span class="text-gray-400 px-2">&hellip;</span>
+        <a href="catalogo.html?page=5" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gray-300 text-gray-600 hover:bg-gray-100 transition-colors">5</a>
+        <a href="catalogo.html?page=2" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-gray-300 text-gray-600 hover:bg-gray-100 transition-colors" aria-label="Página siguiente">
+          &rarr;
+        </a>
+      </nav>
     </section>
   </main>
 
 
-  <!-- ════════════════════════════════════════════
-       FOOTER (idéntico al de index.html)
-       ════════════════════════════════════════════ -->
+  <!-- ══════════════════════════════════════════════
+       FOOTER (REUTILIZABLE — mismo bloque que en
+       index.html)
+       ══════════════════════════════════════════════ -->
   <footer class="bg-gray-900 text-gray-300 border-t border-gray-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+
+        <!-- Marca -->
         <div>
-          <a href="index.html" class="text-xl font-serif font-bold text-white tracking-tight block mb-3">Maison&nbsp;Élan</a>
+          <a
+            href="index.html"
+            class="text-xl font-serif font-bold text-white tracking-tight block mb-3"
+          >
+            Maison&nbsp;Élan
+          </a>
           <p class="text-sm text-gray-400 leading-relaxed">
             Moda francesa con alma minimalista.<br />
             Confeccionado con atención al detalle<br />
             y compromiso con la calidad.
           </p>
         </div>
+
+        <!-- Categorías -->
         <div>
-          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">Categorías</h4>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Categorías
+          </h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="catalogo.html?categoria=calzado" class="text-gray-400 hover:text-white transition-colors">Calzado</a></li>
-            <li><a href="catalogo.html?categoria=camisas" class="text-gray-400 hover:text-white transition-colors">Camisas</a></li>
-            <li><a href="catalogo.html?categoria=pantalones" class="text-gray-400 hover:text-white transition-colors">Pantalones</a></li>
-            <li><a href="catalogo.html?categoria=accesorios" class="text-gray-400 hover:text-white transition-colors">Accesorios</a></li>
+            <li>
+              <a href="catalogo.html?categoria=calzado" class="text-gray-400 hover:text-white transition-colors">
+                Calzado
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=camisas" class="text-gray-400 hover:text-white transition-colors">
+                Camisas
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=pantalones" class="text-gray-400 hover:text-white transition-colors">
+                Pantalones
+              </a>
+            </li>
+            <li>
+              <a href="catalogo.html?categoria=accesorios" class="text-gray-400 hover:text-white transition-colors">
+                Accesorios
+              </a>
+            </li>
           </ul>
         </div>
+
+        <!-- Legal -->
         <div>
-          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">Legal</h4>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Legal
+          </h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Términos y condiciones</a></li>
-            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Política de privacidad</a></li>
-            <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Sobre la marca</a></li>
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Términos y condiciones
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Política de privacidad
+              </a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                Sobre la marca
+              </a>
+            </li>
           </ul>
         </div>
+
+        <!-- Contacto -->
         <div>
-          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">Contacto</h4>
+          <h4 class="text-xs uppercase tracking-wider font-semibold text-gray-400 mb-4">
+            Contacto
+          </h4>
           <ul class="space-y-2 text-sm">
             <li class="flex items-start gap-2">
               <span class="text-gray-500" aria-hidden="true">✉</span>
-              <a href="mailto:bonjour@maisonelan.com" class="text-gray-400 hover:text-white transition-colors">bonjour@maisonelan.com</a>
+              <a href="mailto:bonjour@maisonelan.com" class="text-gray-400 hover:text-white transition-colors">
+                bonjour@maisonelan.com
+              </a>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-gray-500" aria-hidden="true">📞</span>
-              <a href="tel:+33123456789" class="text-gray-400 hover:text-white transition-colors">+33 1 23 45 67 89</a>
+              <a href="tel:+33123456789" class="text-gray-400 hover:text-white transition-colors">
+                +33 1 23 45 67 89
+              </a>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-gray-500" aria-hidden="true">📍</span>
               <span class="text-gray-400">París, Francia</span>
             </li>
           </ul>
+
+          <!-- Redes sociales -->
           <div class="flex gap-3 mt-4">
-            <a href="#" class="text-gray-500 hover:text-white transition-colors" aria-label="Instagram">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" /><circle cx="12" cy="10" r="3" /><circle cx="7" cy="17" r="2" /><circle cx="17" cy="17" r="2" /></svg>
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Instagram"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="4" />
+                <circle cx="12" cy="10" r="3" />
+                <circle cx="7" cy="17" r="2" />
+                <circle cx="17" cy="17" r="2" />
+              </svg>
             </a>
-            <a href="#" class="text-gray-500 hover:text-white transition-colors" aria-label="Facebook">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2" /><rect x="4" y="2" width="16" height="4" /></svg>
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Facebook"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+                <rect x="4" y="2" width="16" height="4" />
+              </svg>
             </a>
-            <a href="#" class="text-gray-500 hover:text-white transition-colors" aria-label="Pinterest">
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10" /><rect x="2" y="2" width="20" height="20" rx="10" /></svg>
+            <a
+              href="#"
+              class="text-gray-500 hover:text-white transition-colors"
+              aria-label="Pinterest"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <rect x="2" y="2" width="20" height="20" rx="10" />
+              </svg>
             </a>
           </div>
         </div>
       </div>
+
       <hr class="border-gray-800 my-8" />
-      <div class="text-center text-xs text-gray-500">&copy; 2025 Maison Élan. Todos los derechos reservados.</div>
+      <div class="text-center text-xs text-gray-500">
+        &copy; 2025 Maison Élan. Todos los derechos reservados.
+      </div>
     </div>
   </footer>
 
 
-  <!-- Script: menú móvil toggle -->
+  <!-- Script: menú móvil toggle (JavaScript mínimo y único) -->
   <script>
     (function() {
       var toggle = document.getElementById('menu-toggle');
